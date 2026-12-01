@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TechGym · Squash Centrum Pezinok</title>
-  <meta name="description" content="Butikové fitness centrum TechGym v Pezinku. Stroje Technogym, maximálne 6 cvičiacich, rezervácia online a vstup na MultiSport.">
+  <title>TechGym Pezinok – fitness centrum a posilňovňa Technogym</title>
+  <meta name="description" content="Butikové fitness centrum a posilňovňa TechGym v Pezinku. Stroje Technogym, max. 6 cvičiacich, denne 6:00–22:00. Rezervácia online, vstup aj na MultiSport.">
   <meta name="theme-color" content="#f5f5f7">
   <link rel="canonical" href="https://squashpk.sk/techgym/">
   <link rel="icon" type="image/png" sizes="48x48" href="/images/icons/favicon-48.png">
@@ -16,29 +16,59 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="sk_SK">
   <meta property="og:site_name" content="Squash Centrum Pezinok">
-  <meta property="og:title" content="TechGym · Squash Centrum Pezinok">
-  <meta property="og:description" content="Butikové fitness centrum TechGym v Pezinku. Stroje Technogym, maximálne 6 cvičiacich, rezervácia online a vstup na MultiSport.">
+  <meta property="og:title" content="TechGym Pezinok – fitness centrum a posilňovňa Technogym">
+  <meta property="og:description" content="Butikové fitness centrum a posilňovňa TechGym v Pezinku. Stroje Technogym, max. 6 cvičiacich, denne 6:00–22:00. Rezervácia online, vstup aj na MultiSport.">
   <meta property="og:url" content="https://squashpk.sk/techgym/">
   <meta property="og:image" content="https://squashpk.sk/images/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TechGym · Squash Centrum Pezinok">
-  <meta name="twitter:description" content="Butikové fitness centrum TechGym v Pezinku. Stroje Technogym, maximálne 6 cvičiacich, rezervácia online a vstup na MultiSport.">
+  <meta name="twitter:title" content="TechGym Pezinok – fitness centrum a posilňovňa Technogym">
+  <meta name="twitter:description" content="Butikové fitness centrum a posilňovňa TechGym v Pezinku. Stroje Technogym, max. 6 cvičiacich, denne 6:00–22:00. Rezervácia online, vstup aj na MultiSport.">
   <meta name="twitter:image" content="https://squashpk.sk/images/og.jpg">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "TechGym",
-    "url": "https://squashpk.sk/techgym/",
-    "provider": {
-      "@id": "https://squashpk.sk/#business"
-    },
-    "areaServed": {
-      "@id": "https://squashpk.sk/#business"
-    }
+    "@graph": [
+      {
+        "@type": "ExerciseGym",
+        "@id": "https://squashpk.sk/techgym/#gym",
+        "name": "TechGym Pezinok",
+        "description": "Butikové fitness centrum a posilňovňa so strojmi Technogym, maximálne 6 cvičiacich naraz.",
+        "url": "https://squashpk.sk/techgym/",
+        "image": "https://squashpk.sk/images/sports/techgym-05.jpg",
+        "telephone": "+421903220201",
+        "email": "karin.squash@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Tolstého 1A",
+          "postalCode": "902 01",
+          "addressLocality": "Pezinok",
+          "addressCountry": "SK"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "06:00",
+          "closes": "22:00"
+        },
+        "containedInPlace": {
+          "@id": "https://squashpk.sk/#business"
+        },
+        "sameAs": [
+          "https://www.instagram.com/techgympk/"
+        ]
+      }
+    ]
   }
   </script>
 </head>

@@ -30,58 +30,106 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": [
-      "SportsActivityLocation",
-      "LocalBusiness"
-    ],
-    "@id": "https://squashpk.sk/#business",
-    "name": "Squash Centrum Pezinok",
-    "alternateName": [
-      "Squash Centrum / Techgym",
-      "TechGym Pezinok"
-    ],
-    "url": "https://squashpk.sk/",
-    "image": "https://squashpk.sk/images/og.jpg",
-    "telephone": "+421903220201",
-    "email": "karin.squash@gmail.com",
-    "priceRange": "6–16 €",
-    "description": "Squash, TechGym, lezecká stena a stolný tenis v Pezinku. Rezervujte si termín online, vstup je na QR kód. Tolstého 1A.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Tolstého 1A",
-      "postalCode": "902 01",
-      "addressLocality": "Pezinok",
-      "addressCountry": "SK"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.2864866,
-      "longitude": 17.2572162
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "opens": "06:00",
-      "closes": "22:00"
-    },
-    "sameAs": [
-      "https://www.instagram.com/techgympk/"
-    ],
-    "potentialAction": {
-      "@type": "ReserveAction",
-      "target": {
-        "@type": "EntryPoint",
-        "url": "https://gymify.sk/gym/squash-centrum/booking?hideDefaultHeader=0&preferredType=0"
+    "@graph": [
+      {
+        "@type": [
+          "SportsActivityLocation",
+          "LocalBusiness"
+        ],
+        "@id": "https://squashpk.sk/#business",
+        "name": "Squash Centrum Pezinok",
+        "alternateName": [
+          "Squash Centrum / TechGym",
+          "TechGym Pezinok",
+          "Squash PK"
+        ],
+        "url": "https://squashpk.sk/",
+        "logo": "https://squashpk.sk/images/icons/favicon-192.png",
+        "image": [
+          "https://squashpk.sk/images/og.jpg",
+          "https://squashpk.sk/images/sports/squash-court-wide.jpg",
+          "https://squashpk.sk/images/sports/techgym-05.jpg",
+          "https://squashpk.sk/images/sports/lezecka-01.jpg"
+        ],
+        "telephone": "+421903220201",
+        "email": "karin.squash@gmail.com",
+        "priceRange": "6–16 €",
+        "currenciesAccepted": "EUR",
+        "paymentAccepted": "Platobná karta, kredit, permanentka, MultiSport",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Tolstého 1A",
+          "postalCode": "902 01",
+          "addressLocality": "Pezinok",
+          "addressRegion": "Bratislavský kraj",
+          "addressCountry": "SK"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 48.2864866,
+          "longitude": 17.2572162
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Squash+Centrum+Pezinok+Tolst%C3%A9ho+1A",
+        "areaServed": [
+          "Pezinok",
+          "Modra",
+          "Svätý Jur",
+          "Šenkvice",
+          "Limbach",
+          "Viničné",
+          "Grinava"
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "06:00",
+          "closes": "22:00"
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Parkovanie",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Šatne a sprchy",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Vstup na kartu MultiSport",
+            "value": true
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/techgympk/"
+        ],
+        "department": [
+          {
+            "@id": "https://squashpk.sk/techgym/#gym"
+          },
+          {
+            "@id": "https://squashpk.sk/lezecka-stena/#climbing"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": {
+            "@type": "EntryPoint",
+            "url": "https://gymify.sk/gym/squash-centrum/booking?hideDefaultHeader=0&preferredType=0"
+          }
+        }
       }
-    }
+    ]
   }
   </script>
 </head>
