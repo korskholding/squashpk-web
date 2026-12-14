@@ -787,6 +787,9 @@ table.prices .flag {
     text-align: center;
     margin-top: 8px;
   }
+  .nav-links > li:last-child {
+    margin-top: 36px;
+  }
   .site-header.is-over-hero .nav-links a { color: var(--text) !important; }
   body.nav-open { overflow: hidden; }
 
